@@ -1,0 +1,31 @@
+# ===== Keil MDK 编译产物 =====
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.sct
+*.dep
+*.htm
+*.build_log.htm
+Project/Objects/
+Project/Listings/
+Project/DebugConfig/
+
+# ===== 个人复习备份（.bak_ 系列，不进作品仓库）=====
+*.bak
+*.bak_*
+*_bak*
+*.orig
+
+# ===== 编辑器 / 系统文件 =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
